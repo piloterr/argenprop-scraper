@@ -207,7 +207,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `toilets` | integer |  |
 | `bedrooms` | integer |  |
 | `currency` | string |  |
-| `expenses` | object |  |
+| `expenses` | null |  |
 | `latitude` | number |  |
 | `location` | string |  |
 | `services` | string[] |  |
@@ -377,23 +377,23 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].rooms` | integer |  |
 | `results[].title` | string |  |
 | `results[].address` | string |  |
-| `results[].toilets` | object |  |
+| `results[].toilets` | null |  |
 | `results[].bedrooms` | integer |  |
 | `results[].currency` | string |  |
-| `results[].expenses` | object |  |
+| `results[].expenses` | null |  |
 | `results[].age_label` | string |  |
 | `results[].age_years` | integer |  |
 | `results[].bathrooms` | integer |  |
-| `results[].condition` | object |  |
+| `results[].condition` | null |  |
 | `results[].operation` | string |  |
 | `results[].agent_name` | string |  |
-| `results[].disposition` | object |  |
+| `results[].disposition` | null |  |
 | `results[].photo_count` | integer |  |
 | `results[].neighborhood` | string |  |
 | `results[].price_display` | string |  |
 | `results[].property_type` | string |  |
 | `results[].covered_area_m2` | integer |  |
-| `results[].expenses_display` | object |  |
+| `results[].expenses_display` | null |  |
 
 ## Code examples in other languages
 
