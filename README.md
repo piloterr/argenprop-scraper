@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Argenprop Property API](#argenprop-property-api) | `/v2/argenprop/property` | 1 | Read one Argenprop listing from its URL or id. You get price, address, rooms, expenses, and the agent when the page shows them. |
-| [Argenprop Search API](#argenprop-search-api) | `/v2/argenprop/search` | 1 | Search Argenprop by neighbourhood or city. Set operation to venta or alquiler, and property_type such as departamentos or casas. Page with pagina. |
+| [Argenprop Property API](#argenprop-property-api) | `/v2/argenprop/property` | 100 | Read one Argenprop listing from its URL or id. You get price, address, rooms, expenses, and the agent when the page shows them. |
+| [Argenprop Search API](#argenprop-search-api) | `/v2/argenprop/search` | 100 | Search Argenprop by neighbourhood or city. Set operation to venta or alquiler, and property_type such as departamentos or casas. Page with pagina. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Argenprop listing from its URL or id. You get price, address, rooms, expenses, and the agent when the page shows them.
 
-`GET | POST https://api.piloterr.com/v2/argenprop/property` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/argenprop/property` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -221,7 +221,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Argenprop by neighbourhood or city. Set operation to venta or alquiler, and property_type such as departamentos or casas. Page with pagina.
 
-`GET | POST https://api.piloterr.com/v2/argenprop/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/argenprop/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -437,7 +437,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/argenprop/property` **1**, `/v2/argenprop/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/argenprop/property` **100**, `/v2/argenprop/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Argenprop API return?
 
